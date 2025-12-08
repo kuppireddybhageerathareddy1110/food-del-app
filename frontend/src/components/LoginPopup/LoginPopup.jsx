@@ -104,7 +104,7 @@ const LoginPopup = ({ setShowLogin }) => {
   <button
     type="button"
     className="admin-btn"
-    onClick={() => window.open("http://localhost:5174/", "_blank")}
+    onClick={() => window.open("https://food-del-app-xi.vercel.app/", "_blank")}
   >
     Login as Admin
   </button>
