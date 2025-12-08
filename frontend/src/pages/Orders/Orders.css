@@ -1,0 +1,76 @@
+.orders {
+  margin: 80px auto;
+  width: 80%;
+  max-width: 900px;
+  font-family: "Poppins", sans-serif;
+  padding-bottom: 50px;
+}
+
+.orders h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #333;
+  font-weight: 600;
+}
+
+.order-item {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 18px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+.order-item:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.14);
+}
+
+.order-item h4 {
+  margin: 0 0 10px;
+  font-size: 20px;
+  color: #d1411e;
+}
+
+.order-item p {
+  font-size: 16px;
+  margin: 4px 0;
+  color: #444;
+}
+
+.no-orders {
+  text-align: center;
+  font-size: 18px;
+  color: #888;
+  margin-top: 20px;
+}
+
+.orders {
+  padding: 20px;
+  text-align: center;
+}
+
+.order-item {
+  background-color: #fff;
+  margin: 12px auto;
+  padding: 20px;
+  width: 70%;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.cancel-btn {
+  margin-top: 10px;
+  padding: 10px 14px;
+  background: #ff4d4d;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.cancel-btn:hover {
+  background: #e60000;
+}

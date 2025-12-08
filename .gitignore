@@ -1,0 +1,6 @@
+# Ignore OS + Vercel + log files
+.DS_Store
+.env
+.env.local
+vercel/
+*.log
