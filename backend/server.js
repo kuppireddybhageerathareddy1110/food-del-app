@@ -9,29 +9,37 @@ import adminRouter from "./routes/adminRoute.js";
 import 'dotenv/config.js';
 
 const app = express();
-const port = 4000;
+const port = process.env.PORT || 4000;
+
+// ✅ Proper CORS for production
+app.use(cors({
+  origin: [
+    "https://food-del-app-9cxv.vercel.app", // Frontend
+    "https://food-del-app-xi.vercel.app"   // Admin Panel
+  ],
+  credentials: true,
+}));
 
 // Middleware
-app.use(cors());
 app.use(express.json());
-app.use(express.urlencoded({ extended: true })); // 🔥 REQUIRED
+app.use(express.urlencoded({ extended: true }));
 
-
-// DB connection
+// DB connect
 connectDB();
+
+// Static images
+app.use("/images", express.static("uploads"));
 
 // Routes
 app.use("/api/food", foodRouter);
-app.use("/images", express.static('uploads'));
 app.use("/api/user", userRouter);
 app.use("/api/cart", cartRouter);
 app.use("/api/order", orderRouter);
 app.use("/api/admin", adminRouter);
-app.use("/images", express.static("uploads"));
 
 app.get("/", (req, res) => {
   res.send("API working");
 });
 
-// Server start
-app.listen(port, () => console.log(`Server started on http://localhost:${port}`));
+// Start server
+app.listen(port, () => console.log(`Server started on port ${port}`));
