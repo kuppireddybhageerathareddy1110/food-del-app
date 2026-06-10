@@ -4,3 +4,7 @@
 .env.local
 vercel/
 *.log
+node_modules/
+.next/
+build/
+dist/
